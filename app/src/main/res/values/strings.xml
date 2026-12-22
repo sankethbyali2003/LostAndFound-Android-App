@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">College Lost &amp; Found</string>
+
+    <string-array name="departments">
+        <item>Select Department</item>
+        <item>Computer Science</item>
+        <item>Electronics</item>
+        <item>Mechanical</item>
+        <item>Civil</item>
+        <item>Electrical</item>
+        <item>MBA</item>
+    </string-array>
+</resources>
